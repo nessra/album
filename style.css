@@ -1,0 +1,144 @@
+    
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+  color: white;
+  background: #474652;
+  background: linear-gradient(90deg, rgba(71, 70, 82, 1) 0%, rgba(94, 97, 110, 1) 50%, rgba(150, 147, 137, 1) 100%);
+
+  
+
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+    
+}
+
+h2 a{
+    text-decoration: none;
+    color: #fff;
+
+}
+
+h2 a:hover{
+    color: black;
+    transition: 1s;
+}
+
+p{
+   text-align: center;
+
+}
+
+img {
+    border-radius: 8px;
+    margin-top: 60px;
+
+    animation-duration: 3s;
+    animation-name: slidein;
+    animation-iteration-count: 1;
+}
+
+@keyframes slidein{
+    from{
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.tracklist{
+    list-style-position: inside;
+    padding: 0;
+    margin: 20px 0;
+   
+}
+
+.tracklist li{
+    width: 80%;
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 15px 20px;
+
+    background-color: #474652;
+    border-radius: 12px;
+}
+
+.tracklist li:hover{
+    background-color: black;
+    transition: 1s;
+}
+
+li a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+}
+
+
+ul {
+    list-style-type: none;
+   
+}
+
+li{
+    background: #474652;
+
+}
+
+
+
+.play-bouton{
+   
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #474652;
+    border: none;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    padding: 0;
+    margin-top: 30px;
+
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.play-bouton:hover{
+    background-color: rgba(4, 4, 4, 0.78);
+}
+
+
+.media-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+}
+
+.play-icon{
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 14px solid #fff;
+    margin-left: 3px;
+}
+
+
