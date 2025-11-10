@@ -1,144 +1,195 @@
-    
-body {
-  font-family: "Roboto Condensed", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
 
-  color: white;
-  background: #474652;
-  background: linear-gradient(90deg, rgba(71, 70, 82, 1) 0%, rgba(94, 97, 110, 1) 50%, rgba(150, 147, 137, 1) 100%);
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Momo+Trust+Sans:wght@200..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
-  
 
+body{
+   background-color: black;
+   color: white;
+   font-family: "Bebas Neue", sans-serif;
 }
 
-h1{
-    text-align: center;
+
+#header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  padding: 15px; 
+
+  position: relative;
+  padding-bottom: 20px;
+
+  font-size: small;
 }
 
-h2{
-    text-align: center;
-    
-}
-
-h2 a{
-    text-decoration: none;
-    color: #fff;
-
-}
-
-h2 a:hover{
-    color: black;
-    transition: 1s;
+#header::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background-color: white; 
+  width: 100%; 
+  position: absolute;
+  left: 10px;
+  top: 70px;
 }
 
 p{
+  font-size: medium;
+}
+
+#centered-box{
+   max-width: 800px;
+   margin-left: auto;
+   margin-right: auto;
+   margin-top: 30px;
+   border: 2px solid white;
+   padding: 20px;
    text-align: center;
-
-}
-
-img {
-    border-radius: 8px;
-    margin-top: 60px;
-
-    animation-duration: 3s;
-    animation-name: slidein;
-    animation-iteration-count: 1;
-}
-
-@keyframes slidein{
-    from{
-        transform: translateX(-100%);
-        opacity: 0;
-    }
-
-    to{
-        transform: translateX(0);
-        opacity: 1;
-    }
-}
-
-.tracklist{
-    list-style-position: inside;
-    padding: 0;
-    margin: 20px 0;
+   margin-bottom: 100px;
    
+
 }
 
-.tracklist li{
-    width: 80%;
-    max-width: 600px;
-    margin: 15px auto;
-    padding: 15px 20px;
 
-    background-color: #474652;
-    border-radius: 12px;
-}
-
-.tracklist li:hover{
-    background-color: black;
-    transition: 1s;
-}
-
-li a{
-    color: white;
-    text-decoration: none;
+#images{
     display: flex;
     justify-content: center;
-    align-items: center; 
-    
+    width: 100%;
+    gap: 100px;
+   
 }
 
 
-ul {
-    list-style-type: none;
+#images img{
+    width: 200px;
+    height: fit-content;
+    border: 2px solid white;
+    transition:  0.6s ease-in-out;
+    display: inline-block;
    
+}
+
+#images img:hover{
+   transform: scale(1.2); 
+   
+}
+
+
+.cover{
+   width: 300px;
+   height: 300px;
+   padding: 0;
+    border: 2px solid white;
+    
+  
+}
+
+#album{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 180px;
+    gap: 20px;
+  
+}
+
+#album a{
+   text-decoration: none;  
+   color: white;
+   transition:  0.3s ease-in-out;
+   display: inline-block;
+   cursor: pointer;
+}
+
+a:hover{
+   
+   transform: scale(1.2); 
 }
 
 li{
-    background: #474652;
+   margin-bottom: 10px;
+   list-style: none;
+   font-size: 25px;
+}
+
+#footer{
+
+  margin-top: 100px;   
+  display: flex;
+  align-items: center;
+  justify-content:center;  
+  position: relative;
+  padding-top: 20px;
+  
+}
+ 
+#footer .logo a{
+ 
+  position: relative;
+  padding: 25px 30px;
+  margin: 40px 0; 
+  color:white;
+  text-decoration: none;
+  margin-right: 5px;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
 
 }
 
 
 
-.play-bouton{
-   
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background-color: #474652;
-    border: none;
-   
-    display: flex;
-    justify-content: center;
-    align-items: center ;
-    padding: 0;
-    margin-top: 30px;
-
-    position: relative;
-    overflow: hidden;
-    
-}
-
-.play-bouton:hover{
-    background-color: rgba(4, 4, 4, 0.78);
+#footer .logo a:hover .fa-spotify {
+    color: #90EE90; 
+    text-shadow: 
+        0 0 10px #1DB954,   
+        0 0 20px #1DB954,
+        0 0 30px #1DB954,
+        0 0 40px #66FF66,   
+        0 0 50px #90EE90;   
+    transform: scale(1.15); 
 }
 
 
-.media-container{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    
-    
+#footer .logo a:hover .fa-youtube {
+    color: #FF6666; 
+    text-shadow: 
+        0 0 10px #FF0000,   
+        0 0 30px #FF0000,
+        0 0 40px #FF3333,
+        0 0 50px #FF6666;
+    transform: scale(1.15);
 }
 
-.play-icon{
-    border-top: 8px solid transparent;
-    border-bottom: 8px solid transparent;
-    border-left: 14px solid #fff;
-    margin-left: 3px;
+
+#footer .logo a:hover .fa-itunes-note {
+    color: #FF99FF;
+    text-shadow: 
+        0 0 10px #FF3399,  
+        0 0 20px #FF3399,
+        0 0 30px #FF3399,
+        0 0 40px #FF66CC,   
+        0 0 50px #FF99FF;   
+    transform: scale(1.15);
 }
+
+
+
+
+
+#footer::before {
+  content: "";
+  display: block;
+  height: 2px;
+  background-color: white; 
+  width: calc(100% - 10px); 
+  position: absolute;
+  left: 10px;
+  top: 0; 
+} 
+  
+
+
 
 
